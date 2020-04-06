@@ -24,7 +24,7 @@ An array of all event IDs for the submission.
 An array of all comment IDs for the submission.
 
 ## Methods
-### `getComments([...ids])`
+### `.getComments([...ids])`
 * `[...ids]` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) A list of all comment ids to retrieve. Leave out to retrieve all.
 
 Get a list of comments made to the submission.
