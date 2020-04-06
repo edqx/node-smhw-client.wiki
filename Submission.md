@@ -26,5 +26,6 @@ An array of all comment IDs for the submission.
 ## Methods
 ### `getComments([...ids])`
 * [...ids] ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) A list of all comment ids to retrieve. Leave out to retrieve all.
+
 Get a list of comments made to the submission.
 Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[SubmissionComment](https://github.com/edqx/node-smhw-client/wiki/SubmissionComment)>
