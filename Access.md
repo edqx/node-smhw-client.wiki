@@ -2,29 +2,29 @@
 Represents authorisation information for the client.
 
 ## Properties
-### `client` ([Client](https://github.com/edqx/node-smhw-client/wiki/Client))
+### `.client` ([Client](https://github.com/edqx/node-smhw-client/wiki/Client))
 The client that initiated the object
 
-### `access_token` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+### `.access_token` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 The token used to make authorised requests.
 
-### `expires_in` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+### `.expires_in` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
 How long until the access token expires in miliseconds.
 
-### `refresh_token` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+### `.refresh_token` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 The token used to refresh the access token once expired.
 
-### `created_timestamp`([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+### `.created_timestamp`([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
 Timestamp when the access token was created.
 
-### `user_id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+### `.user_id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
 The ID for the Client user.
 
-### `school_id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+### `.school_id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
 The ID for the Client user's school.
 
-### `user_type` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+### `.user_type` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 Type of Client user.
 
-### `smhw_token` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
+### `.smhw_token` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 Same as access_token
