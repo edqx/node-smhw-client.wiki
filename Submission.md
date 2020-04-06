@@ -3,7 +3,8 @@ Represents a submission to an assignment.
 
 ## Properties
 `.client` ([Client](https://github.com/edqx/node-smhw-client/wiki/Client))
-The client that initiated the object
+The client that initiated the object.
+
 `.status` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 The status of the submission.
 `.student_id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
