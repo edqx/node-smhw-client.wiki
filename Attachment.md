@@ -6,7 +6,7 @@ Represents an attachment.
 The client that initiated the object
 
 `.id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
-The unique ID of the attachment.
+The ID of the attachment.
 
 `.content_type` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 The type of content that the attachment contains.
