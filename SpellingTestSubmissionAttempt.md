@@ -1,5 +1,5 @@
 # SpellingTestSubmissionAttempt
-Represents an attempt at a submitted spelling test task.
+Represents an attempt of a submitted spelling test task.
 
 ## Properties
 `.text` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
