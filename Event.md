@@ -30,7 +30,7 @@ The ID of the assignment for the event.
 The title of the assignment for the event.
 
 `.assignment_type` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
-The type of the assignment for the event. (Homework, Quiz, SpellingTest, etc.)
+The type of the assignment for the event.
 
 `.submission_id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
 The ID of the submission for the event.
