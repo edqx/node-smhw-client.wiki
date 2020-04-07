@@ -85,8 +85,8 @@ An array of IDs to attachments.
 * `[...ids]` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) A list of all attachment IDs to retrieve. Leave out to retrieve all.
 
 Get a list of attachments attached to the submission.
-Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Attachment](https://github.com/edqx/node-smhw-client/wiki/Attachment)[Attachment](https://github.com/edqx/node-smhw-client/wiki/Attachment)>>
+Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Attachment](https://github.com/edqx/node-smhw-client/wiki/Attachment)>>
 
 ### `.getClassGroup()`
 Get the class group object for the assignment.
-Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Attachment](https://github.com/edqx/node-smhw-client/wiki/ClassGroup)>
+Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[ClassGroup](https://github.com/edqx/node-smhw-client/wiki/ClassGroup)>
