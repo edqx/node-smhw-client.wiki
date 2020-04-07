@@ -13,4 +13,4 @@ Whether or not the answer was correct.
 
 
 ***
-<sub>[1]</sub> Not timestamp so I don't need to convert back to the original object. To get timestamp: `new Date(.start).getTime()`
+**[1]** Not timestamp so I don't need to convert back to the original object. To get timestamp: `new Date(.start).getTime()`
