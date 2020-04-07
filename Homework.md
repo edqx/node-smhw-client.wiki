@@ -1,4 +1,4 @@
-# FlexibleTask
+# Homework
 Represents a homework assignment.
 
 **Extends [Assignment](https://github.com/edqx/node-smhw-client/wiki/Assignment)**
