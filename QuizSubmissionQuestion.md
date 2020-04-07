@@ -31,3 +31,18 @@ The second attempt made to answer the submitted quiz question.
 
 `.attempt3` ([QuizSubmissionAttempt](https://github.com/edqx/node-smhw-client/wiki/QuizSubmissionAttempt))
 The third attempt made to answer the submitted quiz question.
+
+## Methods
+### `.setStarted(<attempt>[, date])`
+* `attempt` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) Which attempt to start.
+* `date` ([Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)) When the attempt was started.
+
+Set a question attempt as started.
+Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[QuizSubmissionQuestion](https://github.com/edqx/node-smhw-client/wiki/QuizSubmissionQuestion)>
+
+### `.submitAnswer(<attempt>, <answer>)`
+* `attempt` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) Which attempt to submit an answer to.
+* `answer` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)) What answer to submit.
+
+Answer a question attempt.
+Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[QuizSubmissionQuestion](https://github.com/edqx/node-smhw-client/wiki/QuizSubmissionQuestion)>
