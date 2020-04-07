@@ -1,7 +1,7 @@
 # School
 Represents a school.
 
-**extends [SchoolIncomplete](https://github.com/edqx/node-smhw-client/wiki/SchoolIncomplete)**
+**Extends [SchoolIncomplete](https://github.com/edqx/node-smhw-client/wiki/SchoolIncomplete)**
 ## Properties
 `.description` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 The description of the school.
