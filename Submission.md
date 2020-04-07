@@ -1,5 +1,5 @@
 # Submission
-Represents a submission to an assignment on SMHW.
+Represents a submission to an assignment.
 
 ## Properties
 `.client` ([Client](https://github.com/edqx/node-smhw-client/wiki/Client))
