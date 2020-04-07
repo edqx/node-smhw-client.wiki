@@ -1,7 +1,7 @@
 # Student
 Represents a student.
 
-**Extends [User](https://github.com/edqx/node-smhw-client/wiki/User)
+**Extends [User](https://github.com/edqx/node-smhw-client/wiki/User)**
 
 ## Properties
 `.year` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
