@@ -30,60 +30,72 @@ Get an authorisation token to make authorised requests, get private user data an
 Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<`true`>
 
 ### `.getTodo()`
+
 Get a list of tasks todo.
 Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Task](https://github.com/edqx/node-smhw-client/wiki/Task)>>
 
 ### `.getHomework(<id>)`
 * `id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) ID of the homework to retrieve.
+
 Get a homework by ID.
 Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Homework](https://github.com/edqx/node-smhw-client/wiki/Homework)>
 
 ### `.getQuiz(<id>)`
 * `id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) ID of the quiz to retrieve.
+
 Get a quiz by ID.
 Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Quiz](https://github.com/edqx/node-smhw-client/wiki/Quiz)>
 
 ### `.getFlexibleTask(<id>)`
 * `id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) ID of the flexible task to retrieve. 
+
 Get a flexible task by ID.
 Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[FlexibleTask](https://github.com/edqx/node-smhw-client/wiki/FlexibleTask)>
 
 ### `.getSpellingTest(<id>)`
 * `id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) ID of the spelling test to retrieve.
+
 Get a spelling test by ID.
 Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[SpellingTest](https://github.com/edqx/node-smhw-client/wiki/SpellingTest)>
 
 ### `.getHomeworkSubmission(<id>)`
 * `id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) ID of the homework submission to retrieve.
+
 Get a homework submission by ID.
 Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[HomeworkSubmission](https://github.com/edqx/node-smhw-client/wiki/HomeworkSubmission)>
 
 ### `.getQuizSubmission(<id>)`
 * `id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) ID of the quiz submission to retrieve.
+
 Get a quiz submission by ID.
 Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[QuizSubmission](https://github.com/edqx/node-smhw-client/wiki/QuizSubmission)>
 
 ### `.getFlexibleTaskSubmission(<id>)`
 * `id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) ID of the flexible task submission to retrieve.
+
 Get a flexible task submission by ID.
 Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[FlexibleTaskSubmission](https://github.com/edqx/node-smhw-client/wiki/FlexibleTaskSubmission)>
 
 ### `.getSpellingTestSubmission(<id>)`
 * `id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) ID of the spelling test submission to retrieve.
+
 Get a spelling test submission by ID.
 Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[SpellingTestSubmission](https://github.com/edqx/node-smhw-client/wiki/SpellingTestSubmission)>
 
 ### `.getTeacher(<id>)`
 * `id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) ID of the teacher to retrieve.
+
 Get a teacher by ID.
 Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Teacher](https://github.com/edqx/node-smhw-client/wiki/Teacher)>
 
 ### `.getSubmissionMethods()`
+
 Get a list of submission methods.
 Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[SubmissionMethod](https://github.com/edqx/node-smhw-client/wiki/SubmissionMethod)>>
 
 ### `.searchSchools(<term>[, options])`
 * `term` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)) The term to search.
 * `limit` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) The limit of schools to return.
+
 Search schools on SMHW.
 Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Schoolincomplete](https://github.com/edqx/node-smhw-client/wiki/SchoolIncomplete)>>
