@@ -1,5 +1,5 @@
 # Submission
-Represents a submission to an assignment.
+Represents a submission to an assignment on SMHW.
 
 ## Properties
 `.client` ([Client](https://github.com/edqx/node-smhw-client/wiki/Client))
@@ -34,7 +34,7 @@ An array of all comment IDs for the submission.
 
 ## Methods
 ### `.getComments([...ids])`
-* `[...ids]` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) A list of all comment ids to retrieve. Leave out to retrieve all.
+* `[...ids]` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) A list of all comment IDs to retrieve. Leave out to retrieve all.
 
 Get a list of comments made to the submission.
-Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[SubmissionComment](https://github.com/edqx/node-smhw-client/wiki/SubmissionComment)>
+Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[SubmissionComment](https://github.com/edqx/node-smhw-client/wiki/SubmissionComment)>>
