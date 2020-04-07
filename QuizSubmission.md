@@ -11,11 +11,12 @@ The ID of the homework task.
 An array of submitted quiz question IDs.
 
 ## Methods
-### `.postComment(<content>)`
-* `content` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)) The content of the comment to post.
+### `.getSubmissionQuestions([...ids])`
+* `[...ids]` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) A list of all question IDs to retrieve. Leave out to retrieve all.
 
-Post a comment to the submission.
-Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[SubmissionComment](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SubmissionContent)>
+Get a list of submitted quiz questions.
+Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[QuizSubmissionQuestion](https://github.com/edqx/node-smhw-client/wiki/QuizSubmissionQuestion)>>
+
 ### `.postComment(<content>)`
 * `content` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)) The content of the comment to post.
 
