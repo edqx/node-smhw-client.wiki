@@ -1,5 +1,5 @@
 # Assignment
-Represents a base assignment on SMHW. (Homework, Quiz, Spelling Test, etc.)
+Represents a base assignment. (Homework, Quiz, Spelling Test, etc.)
 
 ## Properties
 `.client` ([Client](https://github.com/edqx/node-smhw-client/wiki/Client))
