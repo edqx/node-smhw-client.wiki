@@ -5,7 +5,7 @@ Represents a quiz assignment.
 
 ## Properties
 `.random_order` ([Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
-Whether or not the quiz is to be shown in random order.
+Whether or not the quiz questions are to be shown in random order.
 
 `.time_limit` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
 How long the user has to answer each question in seconds.
@@ -29,7 +29,7 @@ Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refere
 * `[...ids]` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) A list of all submission IDs to retrieve. Leave out to retrieve all.
 
 Get a list of submissions to the assignment.
-Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[HomeworkSubmission](https://github.com/edqx/node-smhw-client/wiki/HomeworkSubmission)>>
+Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[QuizSubmission](https://github.com/edqx/node-smhw-client/wiki/QuizSubmission)>>
 
 ### `.getQuestions([...ids])`
 * `[...ids]` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) A list of all question IDs to retrieve. Leave out to retrieve all.
