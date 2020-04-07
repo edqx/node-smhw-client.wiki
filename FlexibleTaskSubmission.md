@@ -5,7 +5,7 @@ Represents a submission to a flexible task assignment.
 
 ## Properties
 `.flexible_task_id` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
-The ID of the flexible task.
+The ID of the flexible task assignment.
 
 `.grading_comment` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 The comment for the grade given.
