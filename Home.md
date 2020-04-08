@@ -8,4 +8,4 @@ Please remember that the official API is private, so this entire documentation i
 
 Please see the [Getting Started](https://github.com/edqx/node-smhw-client/wiki/Getting+Started) page if needed.
 
-Also remember I am **not** responsible for anything you do with this library. Any consequences of your use with this library in connection with your own school is entirely in your fault
+Also remember I am **not** responsible for anything you do with this library. Any consequences of your use with this library in connection with your own school is entirely in your fault.
