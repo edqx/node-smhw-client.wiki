@@ -95,7 +95,8 @@ Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refere
 
 ### `.searchSchools(<term>[, options])`
 * `term` ([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)) The term to search.
-* `limit` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)) The limit of schools to return.
+* `options` ([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)) The options to include for the search.
+* * `limit` ([Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
 
 Search schools on SMHW.
 Returns [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)<[Schoolincomplete](https://github.com/edqx/node-smhw-client/wiki/SchoolIncomplete)>>
